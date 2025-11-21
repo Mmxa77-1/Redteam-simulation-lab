@@ -1,0 +1,27 @@
+version: "3.9"
+
+services:
+
+  c2-server:
+    build: ./simulator
+    command: python c2_server.py
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./simulator:/app
+
+  phishing-demo:
+    build: ./phishing-demo
+    command: python app.py
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./phishing-demo:/app
+
+  fake-agent:
+    build: ./simulator
+    command: python fake_payload.py
+    depends_on:
+      - c2-server
+    volumes:
+      - ./simulator:/app

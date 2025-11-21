@@ -1,0 +1,36 @@
+[
+  {
+    "ip": "172.20.0.2",
+    "open_ports": [
+      {
+        "port": 22,
+        "banner": "OpenSSH 7.9p1 Debian"
+      },
+      {
+        "port": 80,
+        "banner": "Apache HTTPD 2.4.29"
+      },
+      {
+        "port": 443,
+        "banner": "Nginx Reverse Proxy"
+      }
+    ]
+  },
+  {
+    "ip": "172.20.0.3",
+    "open_ports": [
+      {
+        "port": 21,
+        "banner": "Pure-FTPd"
+      },
+      {
+        "port": 8080,
+        "banner": "Tomcat Development Server"
+      }
+    ]
+  },
+  {
+    "ip": "172.20.0.4",
+    "open_ports": []
+  }
+]

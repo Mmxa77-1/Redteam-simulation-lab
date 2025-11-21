@@ -1,0 +1,6 @@
+{
+  "T1071": "Application Layer Protocol",
+  "T1059": "Command and Scripting Interpreter",
+  "T1087": "Account Discovery",
+  "T1047": "Windows Management Instrumentation"
+}
